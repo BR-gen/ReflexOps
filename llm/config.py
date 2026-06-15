@@ -5,7 +5,7 @@ load_dotenv()
 
 # ── OpenRouter ─────────────────────────────────────────────────────────────────
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
-OPENROUTER_API_KEY  = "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"
+OPENROUTER_API_KEY  = ""
 # OPENROUTER_MODEL    = "qwen/qwen3-next-80b-a3b-instruct:free"
 OPENROUTER_MODEL    = "openai/gpt-oss-20b:free"
 FALLBACK_MODEL      = "openai/gpt-oss-20b:free"
